@@ -1,0 +1,6 @@
+{
+  "name": "O'RMON: Omon Qolish",
+  "description": "Tyan-Shan tog'larida omon qolish haqidagi 3D o'rmon o'yini — PBR, protseduraviy shovqin, subdivision surface, normal map, soyalar, atmosfera sochilishi, skelet animatsiya, zarralar va ranglarni sozlash bilan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
